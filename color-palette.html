@@ -1,0 +1,2518 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ПОЛНАЯ Дизайн-система Taxi Wazir - Цвета + Иконки + Шрифты + Логотипы + Splash Screen Мокапы</title>
+
+    <!-- Font Awesome - все стили -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/regular.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/solid.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/light.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/thin.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/duotone.min.css">
+
+    <!-- Material Icons - все варианты -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Two+Tone" rel="stylesheet">
+
+    <!-- Heroicons - все размеры и стили -->
+    <script src="https://unpkg.com/heroicons@2.0.17/16/solid/index.js" type="module"></script>
+    <script src="https://unpkg.com/heroicons@2.0.17/20/solid/index.js" type="module"></script>
+    <script src="https://unpkg.com/heroicons@2.0.17/24/solid/index.js" type="module"></script>
+    <script src="https://unpkg.com/heroicons@2.0.17/16/outline/index.js" type="module"></script>
+    <script src="https://unpkg.com/heroicons@2.0.17/20/outline/index.js" type="module"></script>
+    <script src="https://unpkg.com/heroicons@2.0.17/24/outline/index.js" type="module"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons@4.29.0/dist/feather.min.js"></script>
+
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Swiper.js для слайдеров -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- Anime.js для анимаций -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <!-- Google Fonts - минималистичные шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Цвета */
+            --yellow: #FFD700;
+            --yellow-dark: #FFA500;
+            --black: #1a1a1a;
+            --white: #ffffff;
+            --gray: #6c757d;
+            --gray-light: #f8f9fa;
+
+            /* Шрифты */
+            --font-montserrat: 'Montserrat', sans-serif;
+            --font-roboto: 'Roboto', sans-serif;
+            --font-inter: 'Inter', sans-serif;
+            --font-open-sans: 'Open Sans', sans-serif;
+            --font-nunito: 'Nunito', sans-serif;
+            --font-poppins: 'Poppins', sans-serif;
+            --font-raleway: 'Raleway', sans-serif;
+            --font-lato: 'Lato', sans-serif;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 16px;
+            color: #6c757d;
+        }
+
+        /* Цветовая палитра */
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .color-card {
+            height: 200px;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .color-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .color-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+        }
+
+        .color-info {
+            position: relative;
+            z-index: 2;
+            color: white;
+        }
+
+        .color-name {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .color-code {
+            font-size: 14px;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        /* Цвета */
+        .yellow { background: linear-gradient(135deg, #FFD700, #FFA500); }
+        .black { background: linear-gradient(135deg, #1a1a1a, #000000); }
+        .white {
+            background: linear-gradient(135deg, #ffffff, #f8f9fa);
+            border: 2px solid #e9ecef;
+        }
+        .white .color-info { color: #1a1a1a; }
+        .gray { background: linear-gradient(135deg, #6c757d, #495057); }
+
+        /* Иконки */
+        .icons-section {
+            margin-top: 60px;
+        }
+
+        .icons-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .icons-header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+        }
+
+        .icons-count {
+            background: linear-gradient(135deg, #FFD700, #FFA500);
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-left: 10px;
+        }
+
+        .icons-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .icon-category {
+            background: white;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+        }
+
+        .category-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .icons-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+            gap: 16px;
+        }
+
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding: 12px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .icon-item:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: scale(1.05);
+        }
+
+        .icon-wrapper {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .icon-item:hover .icon-wrapper {
+            background: #FFD700;
+            box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+        }
+
+        .icon-item:hover .icon-wrapper i,
+        .icon-item:hover .icon-wrapper span {
+            color: #000;
+        }
+
+        .icon-name {
+            font-size: 11px;
+            color: #6c757d;
+            text-align: center;
+            line-height: 1.2;
+        }
+
+        /* Иконки стили */
+        .fa-icon { font-size: 24px; color: #1a1a1a; }
+
+        .material-icon { font-size: 28px; color: #1a1a1a; }
+        .bi-icon { font-size: 24px; color: #1a1a1a; }
+        .ri-icon { font-size: 24px; color: #1a1a1a; }
+
+        /* Специфические категории */
+        .navigation-icons .icon-wrapper { background: rgba(255, 215, 0, 0.1); }
+        .action-icons .icon-wrapper { background: rgba(108, 117, 125, 0.1); }
+        .status-icons .icon-wrapper { background: rgba(0, 0, 0, 0.05); }
+        .vehicle-icons .icon-wrapper { background: rgba(108, 117, 125, 0.1); }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .color-palette {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .color-card {
+                height: 150px;
+            }
+
+            .icons-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .icons-list {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        /* Стили для шрифтов */
+        .font-montserrat { font-family: var(--font-montserrat); }
+        .font-roboto { font-family: var(--font-roboto); }
+        .font-inter { font-family: var(--font-inter); }
+        .font-open-sans { font-family: var(--font-open-sans); }
+        .font-nunito { font-family: var(--font-nunito); }
+        .font-poppins { font-family: var(--font-poppins); }
+        .font-raleway { font-family: var(--font-raleway); }
+        .font-lato { font-family: var(--font-lato); }
+
+        /* Стили кнопок */
+        .font-button {
+            display: inline-block;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            min-width: 120px;
+            margin: 4px;
+        }
+
+                    .font-button.selected {
+                box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.5) !important;
+                transform: scale(1.05);
+            }
+
+        /* Стили для логотипов */
+        .logos-section {
+            margin-top: 80px;
+        }
+
+        .brand-section {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e9ecef;
+            margin-bottom: 40px;
+        }
+
+        .brand-title {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .brand-description {
+            font-size: 16px;
+            color: #6c757d;
+            text-align: center;
+            margin-bottom: 40px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .logos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .logo-variant {
+            background: #f8f9fa;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-variant:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            border-color: #FFD700;
+        }
+
+        .variant-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+            padding: 8px 16px;
+            background: rgba(255, 215, 0, 0.1);
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .logo-preview {
+            margin-bottom: 20px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Специфические цвета для разных приложений */
+        .client-logo { border-left: 4px solid #FFD700; }
+        .driver-logo { border-left: 4px solid #1a1a1a; }
+        .dispatcher-logo { border-left: 4px solid #6c757d; }
+
+        /* Стили для мобильных мокапов */
+        .mobile-section {
+            margin-top: 100px;
+            padding: 60px 0;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        .mobile-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .mobile-header h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+        }
+
+        .mobile-header p {
+            font-size: 18px;
+            color: #6c757d;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* Селектор цветов */
+        .color-selector {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .color-option {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .color-option:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .color-option.active {
+            border-color: #1a1a1a;
+            transform: scale(1.15);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .color-option.yellow { background: #FFD700; }
+        .color-option.black { background: #1a1a1a; }
+        .color-option.white {
+            background: #ffffff;
+            border: 2px solid #e9ecef;
+        }
+        .color-option.gray { background: #6c757d; }
+
+        .color-label {
+            position: absolute;
+            bottom: -25px;
+            font-size: 12px;
+            font-weight: 500;
+            color: #6c757d;
+            text-align: center;
+            width: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .mobile-apps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .mobile-app {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mobile-app::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+        }
+
+        .driver-app::before {
+            background: linear-gradient(90deg, #1a1a1a, #495057);
+        }
+
+        .app-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .app-subtitle {
+            font-size: 16px;
+            color: #6c757d;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Мокап смартфона */
+        .phone-mockup {
+            position: relative;
+            width: 280px;
+            height: 600px;
+            margin: 0 auto 30px;
+            border-radius: 24px;
+            background: #000;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .phone-frame {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            border-radius: 24px;
+            padding: 16px;
+        }
+
+        .phone-screen {
+            width: 100%;
+            height: 100%;
+            background: #000;
+            border-radius: 16px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 30px;
+            background: #000;
+            border-radius: 0 0 16px 16px;
+            z-index: 10;
+        }
+
+        .phone-notch::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+        }
+
+        /* Splash screen контент */
+        .splash-screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: white;
+            transition: background 0.5s ease;
+        }
+
+        .splash-screen.yellow {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+        }
+
+        .splash-screen.black {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+        }
+
+        .splash-screen.white {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            color: #1a1a1a;
+        }
+
+        .splash-screen.white .splash-logo svg text {
+            fill: #1a1a1a !important;
+        }
+
+        .splash-screen.gray {
+            background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+        }
+
+        /* Стили для логотипов в зависимости от цвета фона */
+        .splash-screen.yellow .splash-logo svg text {
+            fill: #1a1a1a !important;
+        }
+
+        .splash-screen.black .splash-logo svg text {
+            fill: #FFD700 !important;
+        }
+
+        .splash-screen.white .splash-logo svg text {
+            fill: #1a1a1a !important;
+        }
+
+        .splash-screen.gray .splash-logo svg text {
+            fill: #ffffff !important;
+        }
+
+        .splash-logo {
+            width: 280px;
+            height: 160px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .splash-logo svg {
+            width: 100%;
+            height: 100%;
+            max-width: 260px;
+            max-height: 140px;
+            display: block;
+            margin: 0 auto;
+            filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.3));
+            text-align: center;
+        }
+
+        .splash-logo svg text {
+            text-anchor: middle;
+            dominant-baseline: middle;
+        }
+
+        .splash-tagline {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .splash-loader {
+            width: 50px;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 3px;
+            overflow: hidden;
+            position: relative;
+            --loader-color: #FFD700;
+        }
+
+        .splash-loader::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, var(--loader-color), transparent);
+            animation: loading 2s infinite;
+        }
+
+        @keyframes loading {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        /* Слайдер стили */
+        .logo-slider {
+            position: relative;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .swiper {
+            width: 100%;
+            height: 120px;
+        }
+
+        .swiper-slide {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .swiper-slide-active {
+            background: rgba(255, 215, 0, 0.1);
+            border-color: #FFD700;
+            transform: scale(1.05);
+        }
+
+        .swiper-slide svg {
+            width: 180px;
+            height: 80px;
+            filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
+        }
+
+        .swiper-pagination {
+            position: relative;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: #FFD700;
+            transform: scale(1.2);
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: #FFD700 !important;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            width: 40px !important;
+            height: 40px !important;
+            backdrop-filter: blur(10px);
+        }
+
+        .swiper-button-next::after,
+        .swiper-button-prev::after {
+            font-size: 16px !important;
+        }
+
+        /* Анимации для логотипов */
+        .logo-animate {
+            animation: logoFadeIn 0.8s ease-out;
+        }
+
+        @keyframes logoFadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px) scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .logo-glow {
+            filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.5));
+        }
+
+        /* Фон после мобильных приложений */
+        .mobile-section::after {
+            content: '';
+            display: block;
+            height: 100px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .mobile-apps {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .phone-mockup {
+                width: 240px;
+                height: 500px;
+            }
+
+            .splash-screen {
+                padding: 30px;
+            }
+
+            .splash-logo {
+                width: 220px;
+                height: 130px;
+            }
+
+            .splash-logo svg {
+                max-width: 200px;
+                max-height: 110px;
+            }
+
+            .color-selector {
+                gap: 15px;
+            }
+
+            .color-option {
+                width: 50px;
+                height: 50px;
+            }
+
+            .color-label {
+                font-size: 11px;
+                width: 80px;
+            }
+        }
+
+        .font-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Цветовые варианты кнопок */
+        .btn-yellow {
+            background: linear-gradient(135deg, var(--yellow), var(--yellow-dark));
+            color: var(--black);
+        }
+
+        .btn-black {
+            background: linear-gradient(135deg, var(--black), #000000);
+            color: var(--white);
+        }
+
+        .btn-white {
+            background: linear-gradient(135deg, var(--white), var(--gray-light));
+            color: var(--black);
+            border: 2px solid var(--gray);
+        }
+
+        .btn-gray {
+            background: linear-gradient(135deg, var(--gray), #495057);
+            color: var(--white);
+        }
+
+        /* Секция шрифтов */
+        .fonts-section {
+            margin-top: 80px;
+        }
+
+        .fonts-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .fonts-header h2 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--black);
+            margin-bottom: 12px;
+        }
+
+        .fonts-header p {
+            font-size: 16px;
+            color: var(--gray);
+        }
+
+        .font-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .font-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+        }
+
+        .font-name {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        .font-description {
+            font-size: 14px;
+            color: var(--gray);
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .font-sample {
+            margin-bottom: 20px;
+        }
+
+        .font-sample h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--black);
+            margin-bottom: 8px;
+        }
+
+        .font-sample p {
+            font-size: 16px;
+            line-height: 1.5;
+            color: var(--black);
+            margin-bottom: 4px;
+        }
+
+        .font-sample .light {
+            font-weight: 300;
+        }
+
+        .font-sample .regular {
+            font-weight: 400;
+        }
+
+        .font-sample .medium {
+            font-weight: 500;
+        }
+
+        .font-sample .semibold {
+            font-weight: 600;
+        }
+
+        .font-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        /* Медиа запросы для шрифтов */
+        @media (max-width: 768px) {
+            .font-showcase {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .font-card {
+                padding: 20px;
+            }
+
+            .font-buttons {
+                justify-content: center;
+            }
+
+            .font-button {
+                min-width: 100px;
+                padding: 10px 16px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 ПОЛНАЯ Дизайн-система Taxi Wazir</h1>
+            <p>4 цвета + 42 иконки + 8 шрифтов + 18 логотипов + Интерактивные Splash Screen Мокапы</p>
+        </div>
+
+        <!-- Цветовая палитра -->
+        <div class="color-palette">
+            <div class="color-card yellow">
+                <div class="color-info">
+                    <div class="color-name">Такси Желтый</div>
+                    <div class="color-code">#FFD700</div>
+                </div>
+            </div>
+
+            <div class="color-card black">
+                <div class="color-info">
+                    <div class="color-name">Классический Черный</div>
+                    <div class="color-code">#1a1a1a</div>
+                </div>
+            </div>
+
+            <div class="color-card white">
+                <div class="color-info">
+                    <div class="color-name">Чистый Белый</div>
+                    <div class="color-code">#ffffff</div>
+                </div>
+            </div>
+
+            <div class="color-card gray">
+                <div class="color-info">
+                    <div class="color-name">Профессиональный Серый</div>
+                    <div class="color-code">#6c757d</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Иконки -->
+        <div class="icons-section">
+            <div class="icons-header">
+                <h2>🚗 Минималистичные иконки <span class="icons-count">42 иконки</span></h2>
+                <p>7 библиотек: FA (Solid) + Bootstrap + Remix + Material + Heroicons + Feather + Ionicons</p>
+            </div>
+
+            <div class="icons-grid">
+                <!-- Навигация -->
+                <div class="icon-category">
+                    <div class="category-title">🧭 Навигация</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-home fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Главная</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-user fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Профиль</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-cog fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Настройки</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-bell fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Уведомления</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-map-marked-alt fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Карта</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-bars fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Меню</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Действия -->
+                <div class="icon-category">
+                    <div class="category-title">⚡ Действия</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-play fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Старт</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-pause fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Пауза</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-stop fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Стоп</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-check fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Подтвердить</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-times fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Отмена</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-refresh fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Обновить</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Статус -->
+                <div class="icon-category">
+                    <div class="category-title">📊 Статус</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-circle fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Онлайн</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-clock fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Ожидание</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-route fa-icon"></i>
+                            </div>
+                            <div class="icon-name">В пути</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-map-marker-alt fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Локация</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-dollar-sign fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Доход</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-star fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Рейтинг</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Транспорт -->
+                <div class="icon-category">
+                    <div class="category-title">🚙 Транспорт</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-taxi fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Такси</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-car fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Авто</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-gas-pump fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Бензин</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-tools fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Сервис</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-id-card fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Документы</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="fas fa-shield-alt fa-icon"></i>
+                            </div>
+                            <div class="icon-name">Безопасность</div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <!-- Bootstrap Icons -->
+                <div class="icon-category">
+                    <div class="category-title">🎯 Bootstrap Icons</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-house bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Главная BI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-person bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Профиль BI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-geo-alt bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Карта BI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-car-front bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Такси BI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-star bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Рейтинг BI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="bi bi-bell bi-icon"></i>
+                            </div>
+                            <div class="icon-name">Уведомления BI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Remix Icons -->
+                <div class="icon-category">
+                    <div class="category-title">🔥 Remix Icons</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-home-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Главная RI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-user-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Профиль RI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-map-pin-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Карта RI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-car-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Такси RI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-star-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Рейтинг RI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <i class="ri-notification-line ri-icon"></i>
+                            </div>
+                            <div class="icon-name">Уведомления RI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Material Icons -->
+                <div class="icon-category">
+                    <div class="category-title">📱 Material Icons</div>
+                    <div class="icons-list">
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">home</span>
+                            </div>
+                            <div class="icon-name">Главная MI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">person</span>
+                            </div>
+                            <div class="icon-name">Профиль MI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">location_on</span>
+                            </div>
+                            <div class="icon-name">Карта MI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">local_taxi</span>
+                            </div>
+                            <div class="icon-name">Такси MI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">star</span>
+                            </div>
+                            <div class="icon-name">Рейтинг MI</div>
+                        </div>
+                        <div class="icon-item">
+                            <div class="icon-wrapper">
+                                <span class="material-icons material-icon">notifications</span>
+                            </div>
+                            <div class="icon-name">Уведомления MI</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Шрифты -->
+        <div class="fonts-section">
+            <div class="fonts-header">
+                <h2>✍️ Минималистичные шрифты</h2>
+                <p>8 строгих light шрифтов для такси приложения + примеры кнопок</p>
+            </div>
+
+            <div class="font-showcase">
+                <!-- Montserrat -->
+                <div class="font-card">
+                    <div class="font-name font-montserrat">Montserrat</div>
+                    <div class="font-description font-montserrat">Строгий геометрический шрифт, отлично подходит для заголовков и интерфейса</div>
+
+                    <div class="font-sample font-montserrat">
+                        <h3>Montserrat Light</h3>
+                        <p class="light">Такси онлайн • Доставка • Курьер</p>
+                        <p class="regular">Надежная перевозка пассажиров</p>
+                        <p class="medium">Водителям • Пассажирам</p>
+                        <p class="semibold">Выбрать маршрут</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-montserrat">Montserrat</button>
+                        <button class="font-button btn-black font-montserrat">Montserrat</button>
+                        <button class="font-button btn-white font-montserrat">Montserrat</button>
+                        <button class="font-button btn-gray font-montserrat">Montserrat</button>
+                    </div>
+                </div>
+
+                <!-- Roboto -->
+                <div class="font-card">
+                    <div class="font-name font-roboto">Roboto</div>
+                    <div class="font-description font-roboto">Универсальный шрифт Google, идеален для мобильных интерфейсов</div>
+
+                    <div class="font-sample font-roboto">
+                        <h3>Roboto Light</h3>
+                        <p class="light">Заказать такси • Быстрая подача</p>
+                        <p class="regular">Комфортная поездка по городу</p>
+                        <p class="medium">Эконом • Комфорт • Бизнес</p>
+                        <p class="semibold">Найти водителя</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-roboto">Roboto</button>
+                        <button class="font-button btn-black font-roboto">Roboto</button>
+                        <button class="font-button btn-white font-roboto">Roboto</button>
+                        <button class="font-button btn-gray font-roboto">Roboto</button>
+                    </div>
+                </div>
+
+                <!-- Inter -->
+                <div class="font-card">
+                    <div class="font-name font-inter">Inter</div>
+                    <div class="font-description font-inter">Современный читаемый шрифт для цифровых интерфейсов</div>
+
+                    <div class="font-sample font-inter">
+                        <h3>Inter Light</h3>
+                        <p class="light">Городской транспорт • Такси 24/7</p>
+                        <p class="regular">Безопасные поездки с проверенными водителями</p>
+                        <p class="medium">Тарифы • Акции • Бонусы</p>
+                        <p class="semibold">Забронировать</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-inter">Inter</button>
+                        <button class="font-button btn-black font-inter">Inter</button>
+                        <button class="font-button btn-white font-inter">Inter</button>
+                        <button class="font-button btn-gray font-inter">Inter</button>
+                    </div>
+                </div>
+
+                <!-- Open Sans -->
+                <div class="font-card">
+                    <div class="font-name font-open-sans">Open Sans</div>
+                    <div class="font-description font-open-sans">Чистый гуманистический шрифт, дружелюбный и профессиональный</div>
+
+                    <div class="font-sample font-open-sans">
+                        <h3>Open Sans Light</h3>
+                        <p class="light">Доверие • Надежность • Качество</p>
+                        <p class="regular">Перевозки пассажиров по всему городу</p>
+                        <p class="medium">Отзывы • Рейтинги • Гарантии</p>
+                        <p class="semibold">Заказать сейчас</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-open-sans">Open Sans</button>
+                        <button class="font-button btn-black font-open-sans">Open Sans</button>
+                        <button class="font-button btn-white font-open-sans">Open Sans</button>
+                        <button class="font-button btn-gray font-open-sans">Open Sans</button>
+                    </div>
+                </div>
+
+                <!-- Nunito -->
+                <div class="font-card">
+                    <div class="font-name font-nunito">Nunito</div>
+                    <div class="font-description font-nunito">Мягкий округлый шрифт, сочетающий строгость и дружелюбие</div>
+
+                    <div class="font-sample font-nunito">
+                        <h3>Nunito Light</h3>
+                        <p class="light">Комфортные поездки • Лучшие цены</p>
+                        <p class="regular">Современный сервис такси для всех</p>
+                        <p class="medium">Каршеринг • Такси • Доставка</p>
+                        <p class="semibold">Вызвать такси</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-nunito">Nunito</button>
+                        <button class="font-button btn-black font-nunito">Nunito</button>
+                        <button class="font-button btn-white font-nunito">Nunito</button>
+                        <button class="font-button btn-gray font-nunito">Nunito</button>
+                    </div>
+                </div>
+
+                <!-- Poppins -->
+                <div class="font-card">
+                    <div class="font-name font-poppins">Poppins</div>
+                    <div class="font-description font-poppins">Геометрический шрифт с отличной читаемостью на всех размерах</div>
+
+                    <div class="font-sample font-poppins">
+                        <h3>Poppins Light</h3>
+                        <p class="light">Быстрый заказ • Мгновенная подача</p>
+                        <p class="regular">Профессиональные водители с опытом</p>
+                        <p class="medium">Навигация • Трекинг • Оплата</p>
+                        <p class="semibold">Начать поездку</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-poppins">Poppins</button>
+                        <button class="font-button btn-black font-poppins">Poppins</button>
+                        <button class="font-button btn-white font-poppins">Poppins</button>
+                        <button class="font-button btn-gray font-poppins">Poppins</button>
+                    </div>
+                </div>
+
+                <!-- Raleway -->
+                <div class="font-card">
+                    <div class="font-name font-raleway">Raleway</div>
+                    <div class="font-description font-raleway">Элегантный шрифт с характером, подходит для премиум сервиса</div>
+
+                    <div class="font-sample font-raleway">
+                        <h3>Raleway Light</h3>
+                        <p class="light">Премиум такси • VIP сервис</p>
+                        <p class="regular">Эксклюзивные поездки с комфортом</p>
+                        <p class="medium">Бизнес • Аэропорт • Гостиницы</p>
+                        <p class="semibold">Забронировать</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-raleway">Raleway</button>
+                        <button class="font-button btn-black font-raleway">Raleway</button>
+                        <button class="font-button btn-white font-raleway">Raleway</button>
+                        <button class="font-button btn-gray font-raleway">Raleway</button>
+                    </div>
+                </div>
+
+                <!-- Lato -->
+                <div class="font-card">
+                    <div class="font-name font-lato">Lato</div>
+                    <div class="font-description font-lato">Гуманистический шрифт с отличной читаемостью и комфортом</div>
+
+                    <div class="font-sample font-lato">
+                        <h3>Lato Light</h3>
+                        <p class="light">Надежный партнер • Доступные цены</p>
+                        <p class="regular">Качественный сервис такси для города</p>
+                        <p class="medium">Поддержка • Безопасность • Контроль</p>
+                        <p class="semibold">Заказать поездку</p>
+                    </div>
+
+                    <div class="font-buttons">
+                        <button class="font-button btn-yellow font-lato">Lato</button>
+                        <button class="font-button btn-black font-lato">Lato</button>
+                        <button class="font-button btn-white font-lato">Lato</button>
+                        <button class="font-button btn-gray font-lato">Lato</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Логотипы -->
+            <div class="logos-section">
+                <!-- Client App Logo -->
+                <div class="brand-section client-logo">
+                    <div class="brand-title">📱 Taxi Wazir - Клиентское приложение</div>
+                    <div class="brand-description">Логотипы для пассажирского приложения с ярким акцентом и дружелюбным стилем</div>
+
+                    <div class="logos-grid">
+                        <!-- Вариант 1: Классический минималистичный -->
+                        <div class="logo-variant" data-logo="taxi-wazir-1">
+                            <div class="variant-title">Вариант 1: Классический</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="yellowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="45" font-family="Montserrat, sans-serif" font-size="28" font-weight="700" fill="#1a1a1a">Taxi</text>
+                                    <text x="140" y="65" font-family="Montserrat, sans-serif" font-size="28" font-weight="300" fill="url(#yellowGradient)">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 2: Геометрический -->
+                        <div class="logo-variant" data-logo="taxi-wazir-2">
+                            <div class="variant-title">Вариант 2: Геометрический</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="yellowGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="35" font-family="Poppins, sans-serif" font-size="24" font-weight="600" fill="#1a1a1a">TAXI</text>
+                                    <text x="140" y="55" font-family="Poppins, sans-serif" font-size="20" font-weight="400" fill="#6c757d">WAZIR</text>
+                                    <text x="140" y="70" font-family="Poppins, sans-serif" font-size="12" font-weight="500" fill="url(#yellowGradient2)">PREMIUM</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 3: Современный -->
+                        <div class="logo-variant" data-logo="taxi-wazir-3">
+                            <div class="variant-title">Вариант 3: Современный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="yellowGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="42" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#1a1a1a">Taxi</text>
+                                    <text x="140" y="62" font-family="Inter, sans-serif" font-size="22" font-weight="500" fill="url(#yellowGradient3)">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 4: Минималистичный -->
+                        <div class="logo-variant" data-logo="taxi-wazir-4">
+                            <div class="variant-title">Вариант 4: Минималистичный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="yellowGradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="45" font-family="Montserrat, sans-serif" font-size="32" font-weight="600" fill="#1a1a1a">Taxi</text>
+                                    <text x="140" y="65" font-family="Montserrat, sans-serif" font-size="24" font-weight="300" fill="#6c757d">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 5: Элегантный -->
+                        <div class="logo-variant" data-logo="taxi-wazir-5">
+                            <div class="variant-title">Вариант 5: Элегантный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="elegantGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                        <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                            <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.1"/>
+                                        </filter>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="40" font-family="Poppins, sans-serif" font-size="26" font-weight="600" fill="#1a1a1a">Taxi</text>
+                                    <text x="140" y="60" font-family="Poppins, sans-serif" font-size="22" font-weight="300" fill="url(#elegantGradient)">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 6: Динамичный -->
+                        <div class="logo-variant" data-logo="taxi-wazir-6">
+                            <div class="variant-title">Вариант 6: Динамичный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="dynamicGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="42" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#1a1a1a">TAXI</text>
+                                    <text x="140" y="62" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="url(#dynamicGradient)">WAZIR</text>
+                                </svg>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Driver App Logo -->
+                <div class="brand-section driver-logo">
+                    <div class="brand-title">🚙 Partner Wazir - Водительское приложение</div>
+                    <div class="brand-description">Профессиональные логотипы для водителей с акцентом на надежность и доверие</div>
+
+                    <div class="logos-grid">
+                        <!-- Вариант 1: Профессиональный -->
+                        <div class="logo-variant" data-logo="partner-wazir-1">
+                            <div class="variant-title">Вариант 1: Профессиональный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="blackGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+                                        </linearGradient>
+                                        <linearGradient id="yellowAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="40" font-family="Montserrat, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                    <text x="140" y="60" font-family="Montserrat, sans-serif" font-size="20" font-weight="400" fill="url(#yellowAccent)">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 2: Надежный -->
+                        <div class="logo-variant" data-logo="partner-wazir-2">
+                            <div class="variant-title">Вариант 2: Надежный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="blackGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="38" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">PARTNER</text>
+                                    <text x="140" y="58" font-family="Poppins, sans-serif" font-size="18" font-weight="400" fill="#6c757d">WAZIR</text>
+                                    <text x="140" y="72" font-family="Poppins, sans-serif" font-size="10" font-weight="500" fill="#FFD700">PROFESSIONAL</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 3: Современный -->
+                        <div class="logo-variant" data-logo="partner-wazir-3">
+                            <div class="variant-title">Вариант 3: Современный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Текст -->
+                                    <text x="140" y="42" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                    <text x="140" y="62" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="#FFD700">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Водитель Wazir - Альтернативный вариант -->
+                        <div class="logo-variant" data-logo="driver-wazir-1">
+                            <div class="variant-title">Водитель Wazir - Альтернатива</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="driverGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#495057;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="40" font-family="Montserrat, sans-serif" font-size="24" font-weight="600" fill="#1a1a1a">Водитель</text>
+                                    <text x="140" y="60" font-family="Montserrat, sans-serif" font-size="20" font-weight="400" fill="#FFD700">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 5: Водитель Premium -->
+                        <div class="logo-variant" data-logo="partner-wazir-5">
+                            <div class="variant-title">Вариант 5: Premium Водитель</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="premiumDriver" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="38" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">PARTNER</text>
+                                    <text x="140" y="58" font-family="Poppins, sans-serif" font-size="18" font-weight="400" fill="url(#premiumDriver)">WAZIR</text>
+                                    <text x="140" y="72" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#FFD700">PREMIUM</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 6: Водитель Elite -->
+                        <div class="logo-variant" data-logo="partner-wazir-6">
+                            <div class="variant-title">Вариант 6: Elite Водитель</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Текст -->
+                                    <text x="140" y="40" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                    <text x="140" y="60" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="#FFD700">Wazir</text>
+                                    <text x="140" y="74" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#FFD700">ELITE</text>
+                                </svg>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dispatcher Logo -->
+                <div class="brand-section dispatcher-logo">
+                    <div class="brand-title">🎯 Диспетчер Taxi Wazir</div>
+                    <div class="brand-description">Логотипы для диспетчерской системы с акцентом на контроль и управление</div>
+
+                    <div class="logos-grid">
+                        <!-- Вариант 1: Корпоративный -->
+                        <div class="logo-variant" data-logo="dispatcher-1">
+                            <div class="variant-title">Вариант 1: Корпоративный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="grayGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#6c757d;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#495057;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="38" font-family="Inter, sans-serif" font-size="20" font-weight="600" fill="#1a1a1a">Диспетчер</text>
+                                    <text x="140" y="55" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="url(#grayGradient)">Taxi</text>
+                                    <text x="140" y="70" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="#FFD700">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 2: Технический -->
+                        <div class="logo-variant" data-logo="dispatcher-2">
+                            <div class="variant-title">Вариант 2: Технический</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Текст -->
+                                    <text x="140" y="38" font-family="Poppins, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">DISPATCHER</text>
+                                    <text x="140" y="55" font-family="Poppins, sans-serif" font-size="14" font-weight="500" fill="#6c757d">TAXI</text>
+                                    <text x="140" y="70" font-family="Poppins, sans-serif" font-size="14" font-weight="500" fill="#FFD700">WAZIR</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 3: Минималистичный -->
+                        <div class="logo-variant" data-logo="dispatcher-3">
+                            <div class="variant-title">Вариант 3: Минималистичный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Текст -->
+                                    <text x="140" y="42" font-family="Montserrat, sans-serif" font-size="24" font-weight="500" fill="#1a1a1a">Диспетчер</text>
+                                    <text x="140" y="62" font-family="Montserrat, sans-serif" font-size="18" font-weight="300" fill="#6c757d">Taxi Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 4: Профессиональный -->
+                        <div class="logo-variant" data-logo="dispatcher-4">
+                            <div class="variant-title">Вариант 4: Профессиональный</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="proGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                            <stop offset="0%" style="stop-color:#6c757d;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="40" font-family="Inter, sans-serif" font-size="20" font-weight="600" fill="#1a1a1a">Диспетчер</text>
+                                    <text x="140" y="58" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="#6c757d">Taxi</text>
+                                    <text x="140" y="72" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="#FFD700">Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 5: Командный центр -->
+                        <div class="logo-variant" data-logo="dispatcher-5">
+                            <div class="variant-title">Вариант 5: Командный центр</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <radialGradient id="centerGradient" cx="50%" cy="50%" r="50%">
+                                            <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        </radialGradient>
+                                    </defs>
+
+                                    <!-- Текст -->
+                                    <text x="140" y="38" font-family="Poppins, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">DISPATCH</text>
+                                    <text x="140" y="55" font-family="Poppins, sans-serif" font-size="14" font-weight="500" fill="#6c757d">TAXI</text>
+                                    <text x="140" y="70" font-family="Poppins, sans-serif" font-size="14" font-weight="500" fill="#FFD700">WAZIR</text>
+                                </svg>
+                            </div>
+
+                        </div>
+
+                        <!-- Вариант 6: Сетевой -->
+                        <div class="logo-variant" data-logo="dispatcher-6">
+                            <div class="variant-title">Вариант 6: Сетевой</div>
+                            <div class="logo-preview">
+                                <svg width="280" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Текст -->
+                                    <text x="20" y="42" font-family="Inter, sans-serif" font-size="20" font-weight="600" fill="#1a1a1a">Диспетчер</text>
+                                    <text x="20" y="60" font-family="Inter, sans-serif" font-size="16" font-weight="500" fill="#6c757d">Taxi Wazir</text>
+                                </svg>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мобильные приложения -->
+            <div class="mobile-section">
+                <div class="mobile-header">
+                    <h2>📱 Мобильные приложения</h2>
+                    <p>Интерактивные splash screen'ы с переключением логотипов для Android приложений</p>
+
+                    <!-- Селектор цветов -->
+                    <div class="color-selector">
+                        <div class="color-option yellow active" data-color="yellow">
+                            <span class="color-label">Желтый</span>
+                        </div>
+                        <div class="color-option black" data-color="black">
+                            <span class="color-label">Черный</span>
+                        </div>
+                        <div class="color-option white" data-color="white">
+                            <span class="color-label">Белый</span>
+                        </div>
+                        <div class="color-option gray" data-color="gray">
+                            <span class="color-label">Серый</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mobile-apps">
+                    <!-- Водительское приложение -->
+                    <div class="mobile-app driver-app">
+                        <div class="app-title">🚙 Partner Wazir</div>
+                        <div class="app-subtitle">Приложение для водителей такси</div>
+
+                        <!-- Мокап смартфона -->
+                        <div class="phone-mockup">
+                            <div class="phone-frame">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="splash-screen">
+                                        <div class="splash-logo" id="driver-logo-container">
+                                            <!-- Логотипы для водителей -->
+                                            <svg width="200" height="120" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                                <defs>
+                                                    <linearGradient id="driverGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                        <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                                        <stop offset="100%" style="stop-color:#495057;stop-opacity:1" />
+                                                    </linearGradient>
+                                                </defs>
+                                                <text x="140" y="40" font-family="Montserrat, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                                <text x="140" y="60" font-family="Montserrat, sans-serif" font-size="20" font-weight="400" fill="url(#driverGradient1)">Wazir</text>
+                                            </svg>
+                                        </div>
+                                        <div class="splash-tagline">Профессиональная платформа для водителей</div>
+                                        <div class="splash-loader"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Слайдер логотипов -->
+                        <div class="logo-slider">
+                            <div class="swiper driver-swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- Логотип 1: Partner Wazir (Montserrat) -->
+                                    <div class="swiper-slide" data-logo-index="0">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="driverGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#495057;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="40" font-family="Montserrat, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                            <text x="140" y="60" font-family="Montserrat, sans-serif" font-size="20" font-weight="400" fill="url(#driverGradient1)">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 2: PARTNER WAZIR (Poppins) -->
+                                    <div class="swiper-slide" data-logo-index="1">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="driverGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="38" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">PARTNER</text>
+                                            <text x="140" y="58" font-family="Poppins, sans-serif" font-size="18" font-weight="400" fill="#6c757d">WAZIR</text>
+                                            <text x="140" y="72" font-family="Poppins, sans-serif" font-size="10" font-weight="500" fill="#FFD700">PROFESSIONAL</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 3: Partner Wazir (Inter) -->
+                                    <div class="swiper-slide" data-logo-index="2">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <text x="140" y="42" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                            <text x="140" y="62" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="#FFD700">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 4: Водитель Wazir (Montserrat) -->
+                                    <div class="swiper-slide" data-logo-index="3">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="driverGradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#495057;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="40" font-family="Montserrat, sans-serif" font-size="24" font-weight="600" fill="#1a1a1a">Водитель</text>
+                                            <text x="140" y="60" font-family="Montserrat, sans-serif" font-size="20" font-weight="400" fill="#FFD700">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 5: PARTNER WAZIR (Poppins Premium) -->
+                                    <div class="swiper-slide" data-logo-index="4">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="driverGradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="38" font-family="Poppins, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">PARTNER</text>
+                                            <text x="140" y="58" font-family="Poppins, sans-serif" font-size="18" font-weight="400" fill="url(#driverGradient5)">WAZIR</text>
+                                            <text x="140" y="72" font-family="Poppins, sans-serif" font-size="10" font-weight="600" fill="#FFD700">PREMIUM</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 6: Partner Wazir (Inter Elite) -->
+                                    <div class="swiper-slide" data-logo-index="5">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <text x="140" y="40" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#1a1a1a">Partner</text>
+                                            <text x="140" y="60" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="#FFD700">Wazir</text>
+                                            <text x="140" y="74" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#FFD700">ELITE</text>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- Навигация слайдера -->
+                                <div class="swiper-pagination driver-pagination"></div>
+                                <div class="swiper-button-next driver-next"></div>
+                                <div class="swiper-button-prev driver-prev"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Клиентское приложение -->
+                    <div class="mobile-app">
+                        <div class="app-title">📱 Taxi Wazir</div>
+                        <div class="app-subtitle">Приложение для пассажиров</div>
+
+                        <!-- Мокап смартфона -->
+                        <div class="phone-mockup">
+                            <div class="phone-frame">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="splash-screen">
+                                        <div class="splash-logo" id="client-logo-container">
+                                            <!-- Логотипы для клиентов -->
+                                            <svg width="200" height="120" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                                <defs>
+                                                    <linearGradient id="clientGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                        <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                    </linearGradient>
+                                                </defs>
+                                                <text x="140" y="45" font-family="Montserrat, sans-serif" font-size="28" font-weight="700" fill="#1a1a1a">Taxi</text>
+                                                <text x="140" y="65" font-family="Montserrat, sans-serif" font-size="28" font-weight="300" fill="url(#clientGradient1)">Wazir</text>
+                                            </svg>
+                                        </div>
+                                        <div class="splash-tagline">Быстрая и надежная поездка</div>
+                                        <div class="splash-loader"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Слайдер логотипов -->
+                        <div class="logo-slider">
+                            <div class="swiper client-swiper">
+                                <div class="swiper-wrapper">
+                                    <!-- Логотип 1: Taxi Wazir (Montserrat) -->
+                                    <div class="swiper-slide" data-logo-index="0">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="20" y="45" font-family="Montserrat, sans-serif" font-size="28" font-weight="700" fill="#1a1a1a">Taxi</text>
+                                            <text x="20" y="65" font-family="Montserrat, sans-serif" font-size="28" font-weight="300" fill="url(#clientGradient1)">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 2: TAXI WAZIR (Poppins) -->
+                                    <div class="swiper-slide" data-logo-index="1">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="35" font-family="Poppins, sans-serif" font-size="24" font-weight="600" fill="#1a1a1a">TAXI</text>
+                                            <text x="140" y="55" font-family="Poppins, sans-serif" font-size="20" font-weight="400" fill="#6c757d">WAZIR</text>
+                                            <text x="140" y="70" font-family="Poppins, sans-serif" font-size="12" font-weight="500" fill="url(#clientGradient2)">PREMIUM</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 3: Taxi Wazir (Inter) -->
+                                    <div class="swiper-slide" data-logo-index="2">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="42" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#1a1a1a">Taxi</text>
+                                            <text x="140" y="62" font-family="Inter, sans-serif" font-size="22" font-weight="500" fill="url(#clientGradient3)">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 4: Taxi Wazir (Montserrat Minimal) -->
+                                    <div class="swiper-slide" data-logo-index="3">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="45" font-family="Montserrat, sans-serif" font-size="32" font-weight="600" fill="#1a1a1a">Taxi</text>
+                                            <text x="140" y="65" font-family="Montserrat, sans-serif" font-size="24" font-weight="300" fill="#6c757d">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 5: Taxi Wazir (Poppins Elegant) -->
+                                    <div class="swiper-slide" data-logo-index="4">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                                <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                                    <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.1"/>
+                                                </filter>
+                                            </defs>
+                                            <text x="140" y="40" font-family="Poppins, sans-serif" font-size="26" font-weight="600" fill="#1a1a1a">Taxi</text>
+                                            <text x="140" y="60" font-family="Poppins, sans-serif" font-size="22" font-weight="300" fill="url(#clientGradient5)">Wazir</text>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Логотип 6: TAXI WAZIR (Inter Dynamic) -->
+                                    <div class="swiper-slide" data-logo-index="5">
+                                        <svg width="200" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+                                            <defs>
+                                                <linearGradient id="clientGradient6" x1="0%" y1="0%" x2="100%" y2="0%">
+                                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <text x="140" y="42" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#1a1a1a">TAXI</text>
+                                            <text x="140" y="62" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="url(#clientGradient6)">WAZIR</text>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- Навигация слайдера -->
+                                <div class="swiper-pagination client-pagination"></div>
+                                <div class="swiper-button-next client-next"></div>
+                                <div class="swiper-button-prev client-prev"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Инициализация Feather Icons
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof feather !== 'undefined') {
+                feather.replace();
+            }
+        });
+
+        // Добавляем интерактивность иконкам
+        document.querySelectorAll('.icon-item').forEach(item => {
+            item.addEventListener('click', function() {
+                // Убираем выделение у всех
+                document.querySelectorAll('.icon-item').forEach(i => {
+                    i.classList.remove('selected');
+                });
+
+                // Добавляем выделение к текущему
+                this.classList.add('selected');
+
+                // Копируем имя иконки в буфер обмена
+                const iconName = this.querySelector('.icon-name').textContent;
+                navigator.clipboard.writeText(iconName).then(() => {
+                    // Показываем уведомление
+                    showNotification(`Иконка "${iconName}" скопирована`);
+                });
+            });
+        });
+
+        // Добавляем интерактивность кнопкам шрифтов
+        document.querySelectorAll('.font-button').forEach(button => {
+            button.addEventListener('click', function() {
+                // Убираем выделение у всех кнопок
+                document.querySelectorAll('.font-button').forEach(btn => {
+                    btn.classList.remove('selected');
+                });
+
+                // Добавляем выделение к текущей кнопке
+                this.classList.add('selected');
+
+                // Копируем название шрифта
+                const fontName = this.textContent;
+                navigator.clipboard.writeText(fontName).then(() => {
+                    showNotification(`Шрифт "${fontName}" скопирован`);
+                });
+            });
+        });
+
+        function showNotification(message) {
+            // Создаем уведомление
+            const notification = document.createElement('div');
+            notification.textContent = message;
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #28a745;
+                color: white;
+                padding: 12px 20px;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                z-index: 1000;
+                font-size: 14px;
+                animation: slideIn 0.3s ease;
+            `;
+
+            document.body.appendChild(notification);
+
+            // Удаляем через 2 секунды
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 2000);
+        }
+
+        // Инициализация Swiper слайдеров
+        const driverSwiper = new Swiper('.driver-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            centeredSlides: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.driver-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.driver-next',
+                prevEl: '.driver-prev',
+            },
+            on: {
+                slideChange: function() {
+                    updateSplashLogo('driver', this.activeIndex);
+                    animateSplashLogo('driver');
+                }
+            }
+        });
+
+        const clientSwiper = new Swiper('.client-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            centeredSlides: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.client-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.client-next',
+                prevEl: '.client-prev',
+            },
+            on: {
+                slideChange: function() {
+                    updateSplashLogo('client', this.activeIndex);
+                    animateSplashLogo('client');
+                }
+            }
+        });
+
+        // Функция обновления логотипа в splash screen
+        function updateSplashLogo(type, index) {
+            const containerId = type === 'driver' ? 'driver-logo-container' : 'client-logo-container';
+            const container = document.getElementById(containerId);
+
+            // Получаем SVG из соответствующего слайда
+            const swiperClass = type === 'driver' ? '.driver-swiper' : '.client-swiper';
+            const slide = document.querySelector(`${swiperClass} .swiper-slide[data-logo-index="${index}"]`);
+            const svg = slide ? slide.querySelector('svg') : null;
+
+            if (svg && container) {
+                // Очищаем контейнер и добавляем новый SVG
+                container.innerHTML = '';
+                container.appendChild(svg.cloneNode(true));
+            }
+        }
+
+        // Функция анимации логотипа
+        function animateSplashLogo(type) {
+            const containerId = type === 'driver' ? 'driver-logo-container' : 'client-logo-container';
+            const logoContainer = document.getElementById(containerId);
+            const logo = logoContainer.querySelector('svg');
+
+            if (logo) {
+                // Анимация с помощью Anime.js
+                anime({
+                    targets: logo,
+                    scale: [0.8, 1],
+                    opacity: [0, 1],
+                    duration: 600,
+                    easing: 'easeOutBack'
+                });
+
+                // Добавляем glow эффект
+                logo.classList.add('logo-glow');
+                setTimeout(() => {
+                    logo.classList.remove('logo-glow');
+                }, 1000);
+            }
+        }
+
+        // Добавляем hover эффекты для всех логотипов
+        document.querySelectorAll('.logo-variant').forEach(variant => {
+            variant.addEventListener('mouseenter', function() {
+                const svg = this.querySelector('svg');
+                if (svg) {
+                    svg.style.transform = 'scale(1.05)';
+                    svg.style.transition = 'transform 0.3s ease';
+                }
+            });
+
+            variant.addEventListener('mouseleave', function() {
+                const svg = this.querySelector('svg');
+                if (svg) {
+                    svg.style.transform = 'scale(1)';
+                }
+            });
+        });
+
+        // Функция изменения цвета splash screen
+        function changeSplashColor(color) {
+            // Убираем активный класс у всех опций
+            document.querySelectorAll('.color-option').forEach(option => {
+                option.classList.remove('active');
+            });
+
+            // Добавляем активный класс выбранной опции
+            document.querySelector(`[data-color="${color}"]`).classList.add('active');
+
+            // Меняем фон у всех splash screen
+            document.querySelectorAll('.splash-screen').forEach(screen => {
+                // Убираем все цветовые классы
+                screen.classList.remove('yellow', 'black', 'white', 'gray');
+                // Добавляем выбранный цвет
+                screen.classList.add(color);
+
+                // Меняем цвета элементов в зависимости от фона
+                const taglines = screen.querySelectorAll('.splash-tagline');
+                const loader = screen.querySelector('.splash-loader');
+                const logoSvg = screen.querySelector('.splash-logo svg');
+
+                // Определяем, является ли цвет светлым или темным
+                const isLightBackground = color === 'white' || color === 'yellow';
+
+                if (isLightBackground) {
+                    // Светлый фон - темные элементы
+                    screen.style.color = '#1a1a1a';
+                    taglines.forEach(tagline => {
+                        tagline.style.color = 'rgba(26, 26, 26, 0.7)';
+                    });
+                    if (loader) {
+                        loader.style.background = 'rgba(108, 117, 125, 0.2)';
+                        loader.style.setProperty('--loader-color', 'rgba(108, 117, 125, 0.6)');
+                    }
+                } else {
+                    // Темный фон - светлые элементы
+                    screen.style.color = '#ffffff';
+                    taglines.forEach(tagline => {
+                        tagline.style.color = 'rgba(255, 255, 255, 0.8)';
+                    });
+                    if (loader) {
+                        loader.style.background = 'rgba(255, 255, 255, 0.2)';
+                        loader.style.setProperty('--loader-color', 'rgba(255, 215, 0, 0.8)');
+                    }
+                }
+
+                // Анимируем логотип
+                if (logoSvg) {
+                    anime({
+                        targets: logoSvg,
+                        scale: [0.9, 1],
+                        opacity: [0.7, 1],
+                        duration: 400,
+                        easing: 'easeOutBack'
+                    });
+                }
+            });
+
+            // Анимируем изменение цвета всего экрана
+            anime({
+                targets: '.splash-screen',
+                scale: [0.98, 1],
+                duration: 300,
+                easing: 'easeOutBack'
+            });
+
+            // Добавляем эффект пульсации для активного цвета
+            const activeOption = document.querySelector(`[data-color="${color}"]`);
+            if (activeOption) {
+                anime({
+                    targets: activeOption,
+                    scale: [1, 1.1, 1],
+                    duration: 600,
+                    easing: 'easeOutBack'
+                });
+            }
+        }
+
+        // Обработчики кликов по цветам
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.color-option')) {
+                const colorOption = e.target.closest('.color-option');
+                const color = colorOption.dataset.color;
+                changeSplashColor(color);
+            }
+        });
+
+        // Инициализация анимаций при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            // Устанавливаем начальный цвет (желтый)
+            changeSplashColor('yellow');
+
+            // Анимируем появление логотипов
+            anime({
+                targets: '.splash-logo svg',
+                opacity: [0, 1],
+                scale: [0.5, 1],
+                duration: 800,
+                delay: 300,
+                easing: 'easeOutBack'
+            });
+
+            // Анимируем появление текста
+            anime({
+                targets: '.splash-tagline',
+                opacity: [0, 1],
+                translateY: [20, 0],
+                duration: 600,
+                delay: 800,
+                easing: 'easeOutQuad'
+            });
+
+            // Анимируем loader
+            anime({
+                targets: '.splash-loader',
+                opacity: [0, 1],
+                duration: 400,
+                delay: 1000
+            });
+
+            // Анимируем появление селектора цветов
+            anime({
+                targets: '.color-selector',
+                opacity: [0, 1],
+                translateY: [30, 0],
+                duration: 600,
+                delay: 500,
+                easing: 'easeOutQuad'
+            });
+        });
+
+        // Добавляем анимации
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+            .icon-item.selected {
+                background: rgba(255, 215, 0, 0.2);
+                border: 2px solid #FFD700;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
